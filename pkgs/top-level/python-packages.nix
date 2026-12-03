@@ -562,6 +562,8 @@ self: super: with self; {
 
   aiosaj = callPackage ../development/python-modules/aiosaj { };
 
+  aioseafile = callPackage ../development/python-modules/aioseafile { };
+
   aiosendspin = callPackage ../development/python-modules/aiosendspin { };
 
   aiosendspin-mpris = callPackage ../development/python-modules/aiosendspin-mpris { };
@@ -1205,6 +1207,10 @@ self: super: with self; {
 
   antlr4-python3-runtime = callPackage ../development/python-modules/antlr4-python3-runtime {
     inherit (pkgs) antlr4;
+  };
+
+  antspyx = callPackage ../development/python-modules/antspyx {
+    inherit (pkgs) itk vtk;
   };
 
   anyascii = callPackage ../development/python-modules/anyascii { };
@@ -2846,6 +2852,8 @@ self: super: with self; {
 
   burner-redis = callPackage ../development/python-modules/burner-redis { };
 
+  busylib = callPackage ../development/python-modules/busylib { };
+
   busylight-core = callPackage ../development/python-modules/busylight-core { };
 
   busylight-for-humans = callPackage ../development/python-modules/busylight-for-humans { };
@@ -4160,6 +4168,8 @@ self: super: with self; {
 
   databricks-sql-connector = callPackage ../development/python-modules/databricks-sql-connector { };
 
+  datacache = callPackage ../development/python-modules/datacache { };
+
   dataclass-csv = callPackage ../development/python-modules/dataclass-csv { };
 
   dataclass-factory = callPackage ../development/python-modules/dataclass-factory { };
@@ -4183,6 +4193,8 @@ self: super: with self; {
   datalab-platform = callPackage ../development/python-modules/datalab-platform { };
 
   datalad = callPackage ../development/python-modules/datalad { };
+
+  datalad-core = callPackage ../development/python-modules/datalad-core { };
 
   datalad-gooey = callPackage ../development/python-modules/datalad-gooey { };
 
@@ -7009,6 +7021,8 @@ self: super: with self; {
 
   gin-config = callPackage ../development/python-modules/gin-config { };
 
+  gio-pyio = callPackage ../development/python-modules/gio-pyio { };
+
   gios = callPackage ../development/python-modules/gios { };
 
   gipc = callPackage ../development/python-modules/gipc { };
@@ -7139,6 +7153,8 @@ self: super: with self; {
   google-cloud-access-context-manager =
     callPackage ../development/python-modules/google-cloud-access-context-manager
       { };
+
+  google-cloud-aiplatform = callPackage ../development/python-modules/google-cloud-aiplatform { };
 
   google-cloud-appengine-logging =
     callPackage ../development/python-modules/google-cloud-appengine-logging
@@ -8814,7 +8830,7 @@ self: super: with self; {
       enablePython = true;
       enableRtk = false;
       stdenv =
-        if stdenv.cc.isGNU then pkgs.stdenvAdapters.useLibsFrom stdenv pkgs.gcc13Stdenv else stdenv;
+        if stdenv.cc.isGNU then pkgs.stdenvAdapters.useLibsFrom stdenv pkgs.gcc15Stdenv else stdenv;
     }
   );
 
@@ -9462,6 +9478,8 @@ self: super: with self; {
   kurbopy = callPackage ../development/python-modules/kurbopy { };
 
   kvf = callPackage ../development/python-modules/kvf { };
+
+  kyber-py = callPackage ../development/python-modules/kyber-py { };
 
   l18n = callPackage ../development/python-modules/l18n { };
 
@@ -13393,6 +13411,8 @@ self: super: with self; {
 
   pagelabels = callPackage ../development/python-modules/pagelabels { };
 
+  pagerduty = callPackage ../development/python-modules/pagerduty { };
+
   paginate = callPackage ../development/python-modules/paginate { };
 
   paho-mqtt = callPackage ../development/python-modules/paho-mqtt/default.nix { };
@@ -13616,8 +13636,6 @@ self: super: with self; {
   pdf2docx = callPackage ../development/python-modules/pdf2docx { };
 
   pdf2image = callPackage ../development/python-modules/pdf2image { };
-
-  pdfkit = callPackage ../development/python-modules/pdfkit { };
 
   pdfminer-six = callPackage ../development/python-modules/pdfminer-six { };
 
@@ -14637,6 +14655,8 @@ self: super: with self; {
 
   py-multihash = callPackage ../development/python-modules/py-multihash { };
 
+  py-nanotts = callPackage ../development/python-modules/py-nanotts { };
+
   py-netgear-plus = callPackage ../development/python-modules/py-netgear-plus { };
 
   py-nextbusnext = callPackage ../development/python-modules/py-nextbusnext { };
@@ -15100,6 +15120,8 @@ self: super: with self; {
 
   pydeako = callPackage ../development/python-modules/pydeako { };
 
+  pydeako-community = callPackage ../development/python-modules/pydeako-community { };
+
   pydeck = callPackage ../development/python-modules/pydeck { };
 
   pydeconz = callPackage ../development/python-modules/pydeconz { };
@@ -15117,8 +15139,6 @@ self: super: with self; {
   pydeps = callPackage ../development/python-modules/pydeps { inherit (pkgs) graphviz; };
 
   pydes = callPackage ../development/python-modules/pydes { };
-
-  pydevccu = callPackage ../development/python-modules/pydevccu { };
 
   pydevd = callPackage ../development/python-modules/pydevd { };
 
@@ -21138,6 +21158,8 @@ self: super: with self; {
 
   tiktoken = callPackage ../development/python-modules/tiktoken { };
 
+  tile-ble = callPackage ../development/python-modules/tile-ble { };
+
   tiledb = callPackage ../development/python-modules/tiledb { inherit (pkgs) tiledb; };
 
   tilelang = callPackage ../development/python-modules/tilelang { };
@@ -23138,6 +23160,8 @@ self: super: with self; {
   wordfreq = callPackage ../development/python-modules/wordfreq { };
 
   wordninja = callPackage ../development/python-modules/wordninja { };
+
+  workos = callPackage ../development/python-modules/workos { };
 
   world-bank-data = callPackage ../development/python-modules/world-bank-data { };
 
